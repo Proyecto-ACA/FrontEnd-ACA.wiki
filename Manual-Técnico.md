@@ -1,23 +1,23 @@
 ![image](https://user-images.githubusercontent.com/37675968/175797817-6b5cd50b-ceac-4723-be17-27292b70a6c0.png)
 # Contenido
 # 1. Introducción
-#### El siguiente manual se ha desarrollado con la finalidad de dar a conocer la información necesaria para que posteriormente los desarrolladores que quieran seguir mejorando la página puedan editarlo de una manera apropiada, así como poder realizarle el debido mantenimiento y exploración a la página @Lessa, la cual consta de diferentes actividades para que los usuarios puedan aprender el lenguaje de señas.
+El siguiente manual se ha desarrollado con la finalidad de dar a conocer la información necesaria para que posteriormente los desarrolladores que quieran seguir mejorando la página puedan editarlo de una manera apropiada, así como poder realizarle el debido mantenimiento y exploración a la página @Lessa, la cual consta de diferentes actividades para que los usuarios puedan aprender el lenguaje de señas.
 # 2. Objetivos
 ## 2.1 Objetivo general
-#### Este documento se ha creado con el propósito de mostrar cómo fue diseñada la página web, así como dar referencias de cómo se interactúa con el programa, para que este pueda ser actualizado y darle mantenimiento en caso de que falle. Se diseñó con el propósito de guiar a los programadores como se hizo, código fuente, etc.
+Este documento se ha creado con el propósito de mostrar cómo fue diseñada la página web, así como dar referencias de cómo se interactúa con el programa, para que este pueda ser actualizado y darle mantenimiento en caso de que falle. Se diseñó con el propósito de guiar a los programadores como se hizo, código fuente, etc.
 ## 2.2 Objetivos específicos 
 * Mostrar el código fuente para posibles mejoras o actualizaciones en un futuro.
 * Requisitos para la ejecución de la página web.
 * Describir herramientas utilizadas en el desarrollo.
 # 3. Alcance
-#### El presente documento fue diseñado para explicar el funcionamiento de la página @Lessa junto con la base de datos y demás tecnologías. Puede ser tomado como referente para futuros proyectos semejantes.
+El presente documento fue diseñado para explicar el funcionamiento de la página @Lessa junto con la base de datos y demás tecnologías. Puede ser tomado como referente para futuros proyectos semejantes.
 # 4. Requerimientos técnicos
 ## 4.1 Software
 * Navegador web: Google Chrome, Mozilla Firefox, Opera, etc. Para el manejo de la aplicación.
 * Gestor de base de datos: Postgres (pgAdmin), para la administración de los registros almacenados.
 * Aplicación para desarrollo: Visual Studio Code, para la modificación o actualización del código fuente junto al diseño.
 ## 4.2 Hardware
-#### Requerimientos mínimos para hardware
+Requerimientos mínimos para hardware
 * Procesador: 1.6 GHz o superior
 * Memoria RAM: 3 GB
 * Disco duro: 500 GB
@@ -29,10 +29,10 @@
 * **JavaScript:** JavaScript es un lenguaje de programación que se utiliza principalmente para crear páginas web dinámicas. Permite a los programadores implementar funciones complejas en las páginas web para añadirles  más interactividad.
 * **NodeJS:** NodeJS es un entorno de código abierto (Open Source), multiplataforma y que ejecuta el código Javascript fuera de un navegador. NodeJS  es un entorno de ejecución de Javascript que se orienta a eventos asíncronos (los eventos no dependen de que otros se hayan ejecutado previamente) y que puede construir aplicaciones en red escalables.
 # 6. Ejecución del programa
-#### La página web está alojada localmente.
+La página web está alojada localmente.
 * Como primer paso debemos de clonar el Frontend y Backend alojados en el siguiente repositorio https://github.com/Proyecto-ACA
-* Posteriormente creamos un archivo .env en el Backend y dentro copiamos la información que está dentro del archivo .env_example para poder hacer la conexión con pgAdmin. 
-#### ![image](https://user-images.githubusercontent.com/37675968/175798748-4a690f34-823d-4a3f-9948-d2ae94f972c9.png)
+* Posteriormente creamos un archivo .env en el Backend y dentro copiamos la información que está dentro del archivo .env_example para poder hacer la conexión con pgAdmin.
+# ![image](https://user-images.githubusercontent.com/37675968/175798748-4a690f34-823d-4a3f-9948-d2ae94f972c9.png)
 
 
 
