@@ -46,7 +46,7 @@ En pgAdmin creamos un nuevo script copiamos y pegamos los inserts para posterior
 Después ejecutamos con el siguiente comando para ejecutar
 # ![image](https://user-images.githubusercontent.com/37675968/175830761-bbb2e945-db06-4809-bc4e-07921b67fe53.png)
 Y si no da ningun error, con todo eso ya podemos ver nuestra página web en el localhost con la siguiente url: [Lessa](http://localhost:3000/login)
-# Diagrama Entidad-relación
+# 7. Diagrama Entidad-relación
 ![image](https://user-images.githubusercontent.com/37675968/175830815-b8ef2698-d29e-488d-8190-e0def1dec260.png)
 
 
