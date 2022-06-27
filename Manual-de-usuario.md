@@ -1,10 +1,13 @@
 ![image](https://user-images.githubusercontent.com/37675968/175797817-6b5cd50b-ceac-4723-be17-27292b70a6c0.png)
 # Contenido
-# Introducción
+* [1. Introducción](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-de-usuario/#1-introducci%C3%B3n)
+* [2. Objetivo](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-de-usuario/#2-objetivo)
+* [3. Opciones del sistema](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-de-usuario/#3-opciones-del-sistema)
+# 1. Introducción
 El presente manual pretende ser de guía al usuario para poder comprender mejor todas las funcionalidades que posee la página web, ya sea para uso personal como usuario final para aprender el lenguaje de señas o como programador que dará mantenimiento a la página, para que sea más fácil comprender todas las funcionalidades.
-# Objetivo
+# 2. Objetivo
 El Objetivo de este manual es brindar a los usuarios finales una guía del manual de usuario de la página web @Lessa, de tal manera que oriente al usuario sobre las funcionalidades generales de esta.
-# Opciones del sistema
+# 3. Opciones del sistema
 Al iniciar se mostrará la siguiente página, donde ingresaremos con nuestras credenciales
 # ![image](https://user-images.githubusercontent.com/37675968/175841766-c849d5c7-c549-43c2-a95b-a1b860478ac8.png)
 Tenemos la opción de crear una nueva cuenta en caso de que seamos nuevos usuarios
