@@ -9,8 +9,8 @@
    * [4.1 Software](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/#41-software)
    * [4.2 Hardware](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/#42-hardware)
 * [5. Herramientas y lenguajes utilizados para el desarrollo](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/#5-herramientas-y-lenguajes-utilizados-para-el-desarrollo)
-* [6. Ejecución del programa](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/_edit#6-ejecuci%C3%B3n-del-programa)
-* [7. Diagrama Entidad-relación](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/_edit#7-diagrama-entidad-relaci%C3%B3n)
+* [6. Ejecución del programa](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/#6-ejecuci%C3%B3n-del-programa)
+* [7. Diagrama Entidad-relación](https://github.com/Proyecto-ACA/FrontEnd-ACA/wiki/Manual-T%C3%A9cnico/#7-diagrama-entidad-relaci%C3%B3n)
 # 1. Introducción
 El siguiente manual se ha desarrollado con la finalidad de dar a conocer la información necesaria para que posteriormente los desarrolladores que quieran seguir mejorando la página puedan editarlo de una manera apropiada, así como poder realizarle el debido mantenimiento y exploración a la página @Lessa, la cual consta de diferentes actividades para que los usuarios puedan aprender el lenguaje de señas.
 # 2. Objetivos
