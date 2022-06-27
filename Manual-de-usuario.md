@@ -12,12 +12,12 @@ Al iniciar se mostrará la siguiente página, donde ingresaremos con nuestras cr
 # ![image](https://user-images.githubusercontent.com/37675968/175841766-c849d5c7-c549-43c2-a95b-a1b860478ac8.png)
 Tenemos la opción de crear una nueva cuenta en caso de que seamos nuevos usuarios
 # ![image](https://user-images.githubusercontent.com/37675968/175842081-a64685a2-9673-4da3-9fe0-cb05441b849c.png)
-Después de ingresar nuestras credenciales, se nos mostrará la página principal, donde tenemos diferentes opciones como un diccionario de palabras divididas por categoría, tenemos un buscador para que se nos sea más fácil encontrar la palabra o categoría que necesitemos, tenemos el botón para ir a la sección de lecciones, evaluaciones y estadísticas, También tenemos la opción de administrador.
-# ![image](https://user-images.githubusercontent.com/37675968/175841820-6698c2f6-f118-4539-8eb2-0cf35284909b.png)
+Después de ingresar nuestras credenciales, se nos mostrará la página principal, donde tenemos diferentes opciones como un diccionario de palabras divididas por categoría, tenemos un buscador para que se nos sea más fácil encontrar la palabra o categoría que necesitemos, tenemos el botón para ir a la sección de lecciones, evaluaciones, estadísticas y mapa, También tenemos la opción de administrador.
+# 
 Si nosotros le damos click a una categoría, se nos mostrará una ventana que contiene un listado de palabras.
-# ![image](https://user-images.githubusercontent.com/37675968/175841863-9ee1a241-e7b9-43c1-928a-f798eeba4f1c.png)
-Cuando nosotros seleccionamos una palabra, se nos desplegará otra página que contiene un gift con la palabra en lenguaje de señas, el nombre de la palabra, una imagen representativa y la descripción de la palabra que se despliega al dar pasar el cursor encima de la imagen
-# ![image](https://user-images.githubusercontent.com/37675968/175841903-ee1bdcd1-1a95-4899-9eed-0d0aa8c65249.png)
+# 
+Cuando nosotros seleccionamos una palabra, se nos desplegará otra página que contiene un gif con la palabra en lenguaje de señas, el nombre de la palabra, una imagen representativa y la descripción de la palabra que se despliega al dar pasar el cursor encima de la imagen
+# 
 
 
 
